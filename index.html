@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snack 57</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="assets/images/snack57.jpg" alt="Logo Snack 57" class="logo-img" />
+      <span class="logo-text">Snack 57</span>
+    </div>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li class="dropdown">
+        <a href="#">Menu</a>
+        <ul class="dropdown-content">
+          <li><a href="#" onclick="openSlide('makananBeratSlide')">Makanan Berat</a></li>
+          <li><a href="#" onclick="openSlide('snackRinganSlide')">Snack Ringan</a></li>
+          <li><a href="#" onclick="openSlide('kueTradisionalModernSlide')">Kue Tradisional & Modern</a></li>
+        </ul>
+      </li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#order">Pemesanan</a></li>
+      <li><a href="#footer">Kontak</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="hero">
+    <h1>Selamat Datang di Snack 57</h1>
+    <p>Nikmati hidangan terbaik dengan cita rasa yang menggugah selera. Temukan masakan favorit Anda di sini!</p>
+  </section>
+
+  <section class="search">
+    <input type="text" id="searchBox" placeholder="Cari produk..." onkeyup="searchProduct()" />
+    <ul id="productList">
+  <li>Nasi Goreng</li>
+  <li>Ayam Geprek</li>
+  <li>Ayam Goreng</li>
+  <li>Ayam Bakar</li>
+  <li>Soto Ayam</li>
+  <li>Rendang</li>
+  <li>Rawon</li>
+  <li>Nasi Kuning</li>
+  <li>Nasi Uduk</li>
+  <li>Ikan Bakar</li>
+  <li>Udang Balado</li>
+  <li>Tongseng Kambing</li>
+  <li>Gulai Ayam</li>
+  <li>Gulai Kambing</li>
+  <li>Sate Ayam</li>
+  <li>Sate Kambing</li>
+  <li>Mie Goreng</li>
+  <li>Mie Ayam</li>
+  <li>Lontong Sayur</li>
+  <li>Nasi Campur</li>
+  <li>Keripik Singkong</li>
+  <li>Keripik Pisang</li>
+  <li>Keripik Kentang</li>
+  <li>Kacang Goreng</li>
+  <li>Kacang Bawang</li>
+  <li>Kacang Telur</li>
+  <li>Rengginang</li>
+  <li>Rempeyek Kacang</li>
+  <li>Rempeyek Teri</li>
+  <li>Telor Gabus</li>
+  <li>Usus Crispy</li>
+  <li>Makaroni Pedas</li>
+  <li>Basreng</li>
+  <li>Batagor Kering</li>
+  <li>Cireng Kering</li>
+  <li>Stik Keju</li>
+  <li>Cheese Stick</li>
+  <li>Popcorn</li>
+  <li>Emping Melinjo</li>
+  <li>Sumpia Udang</li>
+  <li>Nastar</li>
+  <li>Putri Salju</li>
+  <li>Kastengel</li>
+  <li>Lapis Legit</li>
+  <li>Lapis Surabaya</li>
+  <li>Serabi</li>
+  <li>Dadar Gulung</li>
+  <li>Klepon</li>
+  <li>Onde-onde</li>
+  <li>Kue Cubit</li>
+  <li>Bolu Kukus</li>
+  <li>Brownies Kukus</li>
+  <li>Chiffon Cake</li>
+  <li>Cheesecake</li>
+  <li>Pie Susu</li>
+  <li>Donat</li>
+  <li>Roti Manis</li>
+  <li>Pukis</li>
+  <li>Martabak Manis</li>
+  <li>Wingko Babat</li>
+</ul>
+  </section>
+
+
+  <section id="about" class="about">
+     <h2>Tentang Kami</h2>
+          <p>
+              Snack 57 adalah usaha kuliner home made yang berdiri sejak tahun 2016, berfokus pada penyediaan aneka
+              makanan ringan, kue tradisional maupun modern, serta makanan berat yang dibuat dengan bahan pilihan dan
+              cita rasa autentik khas rumahan. Kami berawal dari dapur kecil dengan semangat menghadirkan camilan
+              lezat dan berkualitas bagi keluarga, teman, maupun acara-acara spesial.
+            </p>
+            <p>
+              Setiap produk yang kami hasilkan dibuat secara higienis, tanpa bahan pengawet, dan selalu menggunakan bahan
+              baku segar untuk menjaga kualitas rasa. Snack 57 hadir untuk memenuhi kebutuhan kuliner masyarakat yang
+              menginginkan produk rumahan dengan rasa premium namun tetap terjangkau. Kami menyediakan berbagai pilihan
+              menu mulai dari makanan berat seperti rendang, ayam geprek, dan nasi goreng; snack ringan seperti keripik,
+              kacang, dan telor gabus; hingga aneka kue tradisional dan modern seperti nastar, kue cubit, dan brownies kukus.
+            </p>
+            <p>
+              Selama hampir satu dekade berjalan, Snack 57 telah menjadi bagian dari berbagai momen berharga pelanggan kami —
+              mulai dari arisan, rapat, acara ulang tahun, hingga hantaran pernikahan. Kami percaya bahwa makanan bukan hanya
+              sekadar mengenyangkan, tetapi juga menjadi sarana kebersamaan yang menghangatkan suasana.
+            </p>
+            <p>
+              Dengan komitmen terhadap kepuasan pelanggan, kami selalu terbuka terhadap pesanan dalam jumlah besar, pemesanan
+              custom sesuai kebutuhan acara, serta pengiriman langsung ke lokasi. Dukungan pelanggan yang setia membuat kami
+              terus berinovasi dalam mengembangkan menu dan layanan agar semakin mudah diakses secara digital.
+            </p>
+            <p>
+              Melalui website ini, Snack 57 berharap dapat menjangkau lebih banyak pecinta kuliner di seluruh Indonesia.
+              Kami tidak hanya menjual makanan, tetapi juga menghadirkan pengalaman menikmati cita rasa rumahan yang
+              berkualitas, praktis, dan penuh kehangatan. Terima kasih telah mempercayakan momen spesial Anda bersama Snack 57!
+            </p>
+
+    <h4 class="about-heading">Mengapa Memilih Snack 57?</h4>
+    <ul class="about-list">
+      <li><b>✓ Home Made & Fresh</b> – Semua produk dibuat segar dengan bahan berkualitas tinggi.</li>
+      <li><b>✓ Tanpa Pengawet</b> – Kami mengutamakan kesehatan dan cita rasa alami.</li>
+      <li><b>✓ Varian Beragam</b> – Snack ringan, kue tradisional & modern, hingga makanan berat.</li>
+      <li><b>✓ Bisa Custom Order</b> – Sesuaikan pesanan sesuai kebutuhan Anda.</li>
+      <li><b>✓ Pelayanan Ramah & Profesional</b> – Kami siap melayani dengan sepenuh hati.</li>
+    </ul>
+  </section>
+
+  <section id="produk" class="produk">
+    <h2>Produk Kami</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="assets/images/nastar.jpg" alt="Nastar" />
+        <h5>Nastar</h5>
+        <p>Nastar Snack 57 cocok untuk berbagai kesempatan, dari hari raya hingga camilan keluarga.</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/rendang.jpg" alt="Rendang" />
+        <h5>Rendang</h5>
+        <p>Rendang berkualitas dengan resep tradisional yang kaya rasa dan menggugah selera.</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/telor gabus.jpg" alt="Telor Gabus" />
+        <h5>Telor Gabus</h5>
+        <p>Camilan ringan, renyah, dan gurih yang cocok untuk teman bersantai.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="order-section">
+    <h2>Form Pemesanan</h2>
+    <p>Isi data berikut untuk melakukan pemesanan produk Snack 57 🍪</p>
+    <form id="orderForm" onsubmit="return submitOrder(event)">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" required />
+      </div>
+      <div class="form-group">
+        <label for="produk">Produk Dipesan:</label>
+        <input type="text" id="produk" name="produk" placeholder="Contoh: Nastar, Rendang..." required />
+      </div>
+      <div class="form-group">
+        <label for="jumlah">Jumlah Pesanan:</label>
+        <input type="number" id="jumlah" name="jumlah" min="1" required />
+      </div>
+      <div class="form-group">
+        <label for="kontak">Nomor WhatsApp / Kontak:</label>
+        <input type="text" id="kontak" name="kontak" required />
+      </div>
+      <button type="submit" class="order-btn">Kirim Pesanan</button>
+    </form>
+    <p id="successMessage" class="success-message">
+      ✅ Pesanan Anda telah dikirim! Kami akan segera menghubungi Anda melalui WhatsApp.
+    </p>
+  </section>
+
+  <div id="makananBeratSlide" class="slide-container">
+    <div class="slide-content">
+      <span class="close-btn" onclick="closeSlide('makananBeratSlide')">&times;</span>
+      <h2>Makanan Berat</h2>
+     <ul id="makananBeratList">
+  <li>Nasi Goreng</li>
+  <li>Ayam Geprek</li>
+  <li>Ayam Goreng</li>
+  <li>Ayam Bakar</li>
+  <li>Soto Ayam</li>
+  <li>Rendang</li>
+  <li>Rawon</li>
+  <li>Nasi Kuning</li>
+  <li>Nasi Uduk</li>
+  <li>Ikan Bakar</li>
+  <li>Udang Balado</li>
+  <li>Tongseng Kambing</li>
+  <li>Gulai Ayam</li>
+  <li>Gulai Kambing</li>
+  <li>Sate Ayam</li>
+  <li>Sate Kambing</li>
+  <li>Mie Goreng</li>
+  <li>Mie Ayam</li>
+  <li>Lontong Sayur</li>
+  <li>Nasi Campur</li>
+    </ul>
+      <p>Bisa request menu lainnya! Hubungi kami untuk custom order.</p>
+    </div>
+  </div>
+
+  <div id="snackRinganSlide" class="slide-container">
+    <div class="slide-content">
+      <span class="close-btn" onclick="closeSlide('snackRinganSlide')">&times;</span>
+      <h2>Snack Ringan</h2>
+     <ul id="snackRinganList">
+  <li>Keripik Singkong</li>
+  <li>Keripik Pisang</li>
+  <li>Keripik Kentang</li>
+  <li>Kacang Goreng</li>
+  <li>Kacang Bawang</li>
+  <li>Kacang Telur</li>
+  <li>Rengginang</li>
+  <li>Rempeyek Kacang</li>
+  <li>Rempeyek Teri</li>
+  <li>Telor Gabus</li>
+  <li>Usus Crispy</li>
+  <li>Makaroni Pedas</li>
+  <li>Basreng</li>
+  <li>Batagor Kering</li>
+  <li>Cireng Kering</li>
+  <li>Stik Keju</li>
+  <li>Cheese Stick</li>
+  <li>Popcorn</li>
+  <li>Emping Melinjo</li>
+  <li>Sumpia Udang</li>
+    </ul>
+      <p>Tersedia dalam berbagai ukuran kemasan.</p>
+    </div>
+  </div>
+
+  <div id="kueTradisionalModernSlide" class="slide-container">
+    <div class="slide-content">
+      <span class="close-btn" onclick="closeSlide('kueTradisionalModernSlide')">&times;</span>
+      <h2>Kue Tradisional & Modern</h2>
+      <ul id="kueTradisionalList">
+  <li>Nastar</li>
+  <li>Putri Salju</li>
+  <li>Kastengel</li>
+  <li>Lapis Legit</li>
+  <li>Lapis Surabaya</li>
+  <li>Serabi</li>
+  <li>Dadar Gulung</li>
+  <li>Klepon</li>
+  <li>Onde-onde</li>
+  <li>Kue Cubit</li>
+  <li>Bolu Kukus</li>
+  <li>Brownies Kukus</li>
+  <li>Chiffon Cake</li>
+  <li>Cheesecake</li>
+  <li>Pie Susu</li>
+  <li>Donat</li>
+  <li>Roti Manis</li>
+  <li>Pukis</li>
+  <li>Martabak Manis</li>
+  <li>Wingko Babat</li>
+</ul>
+      <p>Kue dibuat segar setiap hari tanpa pengawet.</p>
+    </div>
+  </div>
+
+  <button class="darkmode-btn" onclick="toggleDarkMode()">🌙 Mode Gelap</button>
+
+  <footer id="footer" class="footer">
+    <div class="footer-content">
+      <h3>Snack 57</h3>
+      <p>Usaha kuliner homemade — lezat, sehat, dan terjangkau.</p>
+      <div class="footer-links">
+        <a href="#">📍 Jakarta</a> |
+        <a href="#">📞 089609218739</a> |
+        <a href="#">📸 Snack57</a>
+      </div>
+      <p class="footer-credit">
+        © 2025 Snack 57 — Dibuat oleh <b>Tim Kita</b>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  padding-top: 100px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ff69b4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ff1493;
+  min-width: 150px;
+  border-radius: 5px;
+  padding: 5px 0;
+  z-index: 9999;
+}
+
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dropdown:hover .dropdown-content {display: block;}
+.nav-links a:hover {color: #fffbea;}
+
+/* Hero */
+.hero {text-align:center;padding:70px 20px;background-color:#ffeaf3;}
+
+/* About */
+.about {padding:40px 20px;text-align:center;}
+.about-list{list-style:none;padding:0;max-width:600px;margin:auto;text-align:left;}
+
+/* Produk */
+.produk{text-align:center;padding:40px 20px;background:#fff;}
+.card-container{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card{width:300px;background:#fff;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);padding:15px;transition:.3s;}
+.card:hover{transform:scale(1.05);}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:10px;}
+
+/* Search */
+.search{text-align:center;margin:30px 0;}
+#searchBox{width:60%;padding:10px;border:2px solid #ff69b4;border-radius:8px;outline:none;}
+#productList {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  display: none; /* sembunyikan daftar saat belum mengetik */
+}
+
+
+/* Form Pemesanan */
+.order-section{text-align:center;background-color:#fff7fb;padding:40px 20px;border-top:3px solid #ff69b4;}
+.order-section h2{color:#ff1493;margin-bottom:10px;}
+form{max-width:500px;margin:0 auto;text-align:left;background:white;padding:25px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+.form-group{margin-bottom:15px;}
+.form-group label{font-weight:bold;color:#ff1493;display:block;margin-bottom:5px;}
+.form-group input{width:100%;padding:10px;border:2px solid #ff69b4;border-radius:8px;outline:none;}
+.order-btn{width:100%;background-color:#ff69b4;color:white;border:none;padding:12px;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;transition:.3s;}
+.order-btn:hover{background-color:#ff1493;}
+.success-message{margin-top:20px;color:green;font-weight:bold;display: none;}
+
+/* Slide */
+.slide-container{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:1000;overflow-y:auto;}
+.slide-content{background:white;color:black;width:80%;margin:100px auto;padding:20px;border-radius:10px;}
+.close-btn{float:right;color:red;font-size:24px;cursor:pointer;}
+
+/* Dark Mode */
+.dark-mode{background-color:#1b1b1b;color:white;}
+.darkmode-btn{background-color:#ff69b4;color:white;border:none;padding:10px 15px;border-radius:5px;position:fixed;bottom:20px;right:20px;cursor:pointer;}
+
+/* Footer */
+.footer{background-color:#ff69b4;color:white;text-align:center;padding:20px;}
+.footer a{color:white;text-decoration:none;font-weight:bold;}
+.footer-credit{margin-top:10px;font-size:14px;color:#fffbea;}
+
+/* Responsive */
+@media(max-width:768px){
+  .menu-icon{display:block;}
+  .nav-links{display:none;flex-direction:column;background-color:#ff69b4;width:100%;position:absolute;top:60px;left:0;padding:10px;}
+  .nav-links.active{display:flex;}
+}
